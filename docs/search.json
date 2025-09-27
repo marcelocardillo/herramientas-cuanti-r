@@ -1,0 +1,387 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Herramientas cuantitativas para ciencias sociales con R",
+    "section": "",
+    "text": "Bienvenidos\nEste curso introduce el uso de R en las ciencias sociales, abordando desde conceptos básicos hasta estadística inferencial y modelos causales.\n\n\n\nContenidos\n\nUnidad 1: R como lenguaje\n\nUnidad 2: Concepto de población, muestra, dato y variable\n\nUnidad 3: Operaciones cuantitativas básicas\n\nUnidad 4: Estadística univariada\n\nUnidad 5: Estadística univariada y bivariada\n\nUnidad 6: Estadística inferencial\n\nUnidad 7: Test de hipótesis\n\nUnidad 8: Error estadístico y potencia del test"
+  },
+  {
+    "objectID": "Unidad 8.html",
+    "href": "Unidad 8.html",
+    "title": "Unidad 8. Error estadístico y potencia del test",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 8.html#quarto",
+    "href": "Unidad 8.html#quarto",
+    "title": "Unidad 8. Error estadístico y potencia del test",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 8.html#running-code",
+    "href": "Unidad 8.html#running-code",
+    "title": "Unidad 8. Error estadístico y potencia del test",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 6.html",
+    "href": "Unidad 6.html",
+    "title": "Unidad 6. Estadística inferencial",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 6.html#quarto",
+    "href": "Unidad 6.html#quarto",
+    "title": "Unidad 6. Estadística inferencial",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 6.html#running-code",
+    "href": "Unidad 6.html#running-code",
+    "title": "Unidad 6. Estadística inferencial",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 4.html",
+    "href": "Unidad 4.html",
+    "title": "Unidad 4. Estadística univariada",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 4.html#quarto",
+    "href": "Unidad 4.html#quarto",
+    "title": "Unidad 4. Estadística univariada",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 4.html#running-code",
+    "href": "Unidad 4.html#running-code",
+    "title": "Unidad 4. Estadística univariada",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 2.html",
+    "href": "Unidad 2.html",
+    "title": "Unidad 2. Concepto de población, muestra, dato y variable",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 2.html#quarto",
+    "href": "Unidad 2.html#quarto",
+    "title": "Unidad 2. Concepto de población, muestra, dato y variable",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 2.html#running-code",
+    "href": "Unidad 2.html#running-code",
+    "title": "Unidad 2. Concepto de población, muestra, dato y variable",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "resultados.html",
+    "href": "resultados.html",
+    "title": "Resultados",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "resultados.html#quarto",
+    "href": "resultados.html#quarto",
+    "title": "Resultados",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "resultados.html#running-code",
+    "href": "resultados.html#running-code",
+    "title": "Resultados",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Datos.html",
+    "href": "Datos.html",
+    "title": "Datos",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Datos.html#quarto",
+    "href": "Datos.html#quarto",
+    "title": "Datos",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Datos.html#running-code",
+    "href": "Datos.html#running-code",
+    "title": "Datos",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 1.html",
+    "href": "Unidad 1.html",
+    "title": "Unidad 1. R como Lenguaje",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 1.html#quarto",
+    "href": "Unidad 1.html#quarto",
+    "title": "Unidad 1. R como Lenguaje",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 1.html#running-code",
+    "href": "Unidad 1.html#running-code",
+    "title": "Unidad 1. R como Lenguaje",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 3.html",
+    "href": "Unidad 3.html",
+    "title": "Unidad 3. Operaciones cuantitativas básicas con vectores y matrices",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 3.html#quarto",
+    "href": "Unidad 3.html#quarto",
+    "title": "Unidad 3. Operaciones cuantitativas básicas con vectores y matrices",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 3.html#running-code",
+    "href": "Unidad 3.html#running-code",
+    "title": "Unidad 3. Operaciones cuantitativas básicas con vectores y matrices",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 5.html",
+    "href": "Unidad 5.html",
+    "title": "Unidad 5. Estadística univariada y bivariada",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 5.html#quarto",
+    "href": "Unidad 5.html#quarto",
+    "title": "Unidad 5. Estadística univariada y bivariada",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 5.html#running-code",
+    "href": "Unidad 5.html#running-code",
+    "title": "Unidad 5. Estadística univariada y bivariada",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Unidad 7.html",
+    "href": "Unidad 7.html",
+    "title": "Unidad 7. Test de hipótesis",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 7.html#quarto",
+    "href": "Unidad 7.html#quarto",
+    "title": "Unidad 7. Test de hipótesis",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Unidad 7.html#running-code",
+    "href": "Unidad 7.html#running-code",
+    "title": "Unidad 7. Test de hipótesis",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad1.html",
+    "href": "unidad1.html",
+    "title": "Unidad 1. R como Lenguaje",
+    "section": "",
+    "text": "Lenguaje abierto y replicación del estudio científico\n\nConcepto de dato y variable en R\n\nInstalación del programa, paquetes, repositorios y bases de datos\n\nDirectorio de trabajo\n\nIntroducción a R Studio\n\nActualización de paquetes\n\nEmpleo de inteligencia artificial (OpenAI) en R: alcances y limitaciones"
+  },
+  {
+    "objectID": "unidad1.html#quarto",
+    "href": "unidad1.html#quarto",
+    "title": "Unidad 1. R como Lenguaje",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad1.html#running-code",
+    "href": "unidad1.html#running-code",
+    "title": "Unidad 1. R como Lenguaje",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad2.html",
+    "href": "unidad2.html",
+    "title": "Unidad 2. Concepto de población, muestra, dato y variable",
+    "section": "",
+    "text": "Importar y exportar datos a R.\nCurado y manejo inicial de los datos.\nObjetos, vectores, matrices.\nImportar datos en distintos formatos.\nAyuda en R e interpretación de código con OpenAI."
+  },
+  {
+    "objectID": "unidad2.html#quarto",
+    "href": "unidad2.html#quarto",
+    "title": "Unidad 2. Concepto de población, muestra, dato y variable",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad2.html#running-code",
+    "href": "unidad2.html#running-code",
+    "title": "Unidad 2. Concepto de población, muestra, dato y variable",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad8.html",
+    "href": "unidad8.html",
+    "title": "Unidad 8. Error estadístico y potencia del test",
+    "section": "",
+    "text": "Errores de tipo I y II.\n\nSelección del tamaño de muestra.\n\nTamaño del efecto."
+  },
+  {
+    "objectID": "unidad8.html#quarto",
+    "href": "unidad8.html#quarto",
+    "title": "Unidad 8. Error estadístico y potencia del test",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad8.html#running-code",
+    "href": "unidad8.html#running-code",
+    "title": "Unidad 8. Error estadístico y potencia del test",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad6.html",
+    "href": "unidad6.html",
+    "title": "Unidad 6. Estadística inferencial",
+    "section": "",
+    "text": "Aspectos fundamentales.\n\nIntroducción a modelos causales.\n\nRegresiones en R y control de supuestos.\n\nRepresentación gráfica de modelos."
+  },
+  {
+    "objectID": "unidad6.html#quarto",
+    "href": "unidad6.html#quarto",
+    "title": "Unidad 6. Estadística inferencial",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad6.html#running-code",
+    "href": "unidad6.html#running-code",
+    "title": "Unidad 6. Estadística inferencial",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad4.html",
+    "href": "unidad4.html",
+    "title": "Unidad 4. Estadística univariada",
+    "section": "",
+    "text": "Análisis descriptivo de datos cualitativos y cuantitativos.\n\nFunciones de resumen: summary(), str().\n\nMedidas de tendencia central y dispersión.\n\nGráficos de barras, histogramas y cajas."
+  },
+  {
+    "objectID": "unidad4.html#quarto",
+    "href": "unidad4.html#quarto",
+    "title": "Unidad 4. Estadística univariada",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad4.html#running-code",
+    "href": "unidad4.html#running-code",
+    "title": "Unidad 4. Estadística univariada",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad3.html",
+    "href": "unidad3.html",
+    "title": "Unidad 3. Operaciones cuantitativas básicas con vectores y matrices",
+    "section": "",
+    "text": "Arrays, data.frames, listas y matrices.\n\nOperadores lógicos, numéricos y relacionales.\n\nManejo de datos ausentes.\n\nExportar datos de R.\n\nScripts y comandos.\n\nUso de OpenAI como asistente virtual en el curado de datos."
+  },
+  {
+    "objectID": "unidad3.html#quarto",
+    "href": "unidad3.html#quarto",
+    "title": "Unidad 3. Operaciones cuantitativas básicas con vectores y matrices",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad3.html#running-code",
+    "href": "unidad3.html#running-code",
+    "title": "Unidad 3. Operaciones cuantitativas básicas con vectores y matrices",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad5.html",
+    "href": "unidad5.html",
+    "title": "Unidad 5. Estadística univariada y bivariada",
+    "section": "",
+    "text": "Transformación de datos.\n\nCorrelación (Pearson y Spearman).\n\nGráficos de dispersión.\n\nExportación de gráficos en distintos formatos."
+  },
+  {
+    "objectID": "unidad5.html#quarto",
+    "href": "unidad5.html#quarto",
+    "title": "Unidad 5. Estadística univariada y bivariada",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad5.html#running-code",
+    "href": "unidad5.html#running-code",
+    "title": "Unidad 5. Estadística univariada y bivariada",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "unidad7.html",
+    "href": "unidad7.html",
+    "title": "Unidad 7. Test de hipótesis",
+    "section": "",
+    "text": "Estimación puntual e intervalos.\n\nTeorema central del límite.\n\nTest paramétricos y no paramétricos.\n\nTablas de contingencia y Chi².\n\nTest t y prueba U de Mann Whitney."
+  },
+  {
+    "objectID": "unidad7.html#quarto",
+    "href": "unidad7.html#quarto",
+    "title": "Unidad 7. Test de hipótesis",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "unidad7.html#running-code",
+    "href": "unidad7.html#running-code",
+    "title": "Unidad 7. Test de hipótesis",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  }
+]

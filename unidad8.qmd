@@ -1,0 +1,9 @@
+---
+title: " Unidad 8. Error estadístico y potencia del test" 
+format: html
+editor: visual
+---
+
+-   Errores de tipo I y II.\
+-   Selección del tamaño de muestra.\
+-   Tamaño del efecto.

@@ -1,0 +1,15 @@
+---
+title: " Unidad 2. Concepto de población, muestra, dato y variable" 
+format: html
+editor: visual
+---
+
+-   Importar y exportar datos a R.
+
+-   Curado y manejo inicial de los datos.
+
+-   Objetos, vectores, matrices.
+
+-   Importar datos en distintos formatos.
+
+-   Ayuda en R e interpretación de código con *OpenAI*.

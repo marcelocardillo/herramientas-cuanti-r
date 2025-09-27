@@ -1,0 +1,13 @@
+---
+title: "Unidad 1. R como Lenguaje"
+format: html
+editor: visual
+---
+
+-   Lenguaje abierto y replicación del estudio científico\
+-   Concepto de dato y variable en R\
+-   Instalación del programa, paquetes, repositorios y bases de datos\
+-   Directorio de trabajo\
+-   Introducción a R Studio\
+-   Actualización de paquetes\
+-   Empleo de inteligencia artificial (*OpenAI*) en R: alcances y limitaciones

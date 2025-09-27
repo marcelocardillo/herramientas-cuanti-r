@@ -1,0 +1,10 @@
+---
+title: " Unidad 6. Estadística inferencial" 
+format: html
+editor: visual
+---
+
+-   Aspectos fundamentales.\
+-   Introducción a modelos causales.\
+-   Regresiones en R y control de supuestos.\
+-   Representación gráfica de modelos.

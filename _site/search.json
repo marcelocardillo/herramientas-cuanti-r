@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "resultados.html",
+    "href": "resultados.html",
+    "title": "Resultados",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "resultados.html#quarto",
+    "href": "resultados.html#quarto",
+    "title": "Resultados",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "resultados.html#running-code",
+    "href": "resultados.html#running-code",
+    "title": "Resultados",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "Datos.html",
+    "href": "Datos.html",
+    "title": "Datos",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Datos.html#quarto",
+    "href": "Datos.html#quarto",
+    "title": "Datos",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "Datos.html#running-code",
+    "href": "Datos.html#running-code",
+    "title": "Datos",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "R para Cs Sociales",
+    "section": "",
+    "text": "Bienvenidos\nEste sitio contiene recursos y ejemplos del curso Herramientas Cuantitativas para Ciencias Sociales con R. Explorá los resultados y los datos en las secciones correspondientes.\n\n\n\nContenidos\n\nR como lenguaje\n\nLenguaje abierto y replicación del estudio científico.\n\nConcepto de dato y variable en R.\n\nInstalación del programa, paquetes, repositorios y bases de datos.\n\nDirectorio de trabajo.\n\nIntroducción a R Studio.\n\nActualización de paquetes.\n\nEmpleo de inteligencia artificial (OpenAI) en R: alcances y limitaciones.\n\nConcepto de población, muestra, dato y variable\n\nImportar y exportar datos a R.\n\nCurado y manejo inicial de los datos.\n\nObjetos, vectores, matrices.\n\nImportar datos en distintos formatos.\n\nAyuda en R e interpretación de código con OpenAI.\n\nOperaciones cuantitativas básicas con vectores y matrices\n\nArrays, data.frames, listas y matrices.\n\nOperadores lógicos, numéricos y relacionales.\n\nManejo de datos ausentes.\n\nExportar datos de R.\n\nScripts y comandos.\n\nUso de OpenAI como asistente virtual en el curado de datos.\n\nEstadística univariada\n\nAnálisis descriptivo de datos cualitativos y cuantitativos.\n\nFunciones de resumen: summary(), str().\n\nMedidas de tendencia central y dispersión.\n\nGráficos de barras, histogramas y cajas.\n\nEstadística univariada y bivariada\n\nTransformación de datos.\n\nCorrelación (Pearson y Spearman).\n\nGráficos de dispersión.\n\nExportación de gráficos en distintos formatos.\n\nEstadística inferencial\n\nAspectos fundamentales.\n\nIntroducción a modelos causales.\n\nRegresiones en R y control de supuestos.\n\nRepresentación gráfica de modelos.\n\nTest de hipótesis\n\nEstimación puntual e intervalos.\n\nTeorema central del límite.\n\nTest paramétricos y no paramétricos.\n\nTablas de contingencia y Chi².\n\nTest t y prueba U de Mann Whitney.\n\nError estadístico y potencia del test\n\nErrores de tipo I y II.\n\nSelección del tamaño de muestra.\n\nTamaño del efecto."
+  },
+  {
+    "objectID": "index.html#quarto",
+    "href": "index.html#quarto",
+    "title": "R para Cs Sociales",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "index.html#running-code",
+    "href": "index.html#running-code",
+    "title": "R para Cs Sociales",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  }
+]

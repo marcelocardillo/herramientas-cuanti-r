@@ -1,0 +1,10 @@
+---
+title: " Unidad 5. Estadística univariada y bivariada" 
+format: html
+editor: visual
+---
+
+-   Transformación de datos.\
+-   Correlación (Pearson y Spearman).\
+-   Gráficos de dispersión.\
+-   Exportación de gráficos en distintos formatos.

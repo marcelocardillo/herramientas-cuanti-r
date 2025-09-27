@@ -1,0 +1,12 @@
+---
+title: " Unidad 3. Operaciones cuantitativas básicas con vectores y matrices" 
+format: html
+editor: visual
+---
+
+-   Arrays, data.frames, listas y matrices.\
+-   Operadores lógicos, numéricos y relacionales.\
+-   Manejo de datos ausentes.\
+-   Exportar datos de R.\
+-   Scripts y comandos.\
+-   Uso de *OpenAI* como asistente virtual en el curado de datos.

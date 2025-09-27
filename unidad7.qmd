@@ -1,0 +1,11 @@
+---
+title: " Unidad 7. Test de hipótesis" 
+format: html
+editor: visual
+---
+
+-   Estimación puntual e intervalos.\
+-   Teorema central del límite.\
+-   Test paramétricos y no paramétricos.\
+-   Tablas de contingencia y Chi².\
+-   Test t y prueba U de Mann Whitney.

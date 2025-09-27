@@ -1,0 +1,10 @@
+---
+title: " Unidad 4. Estadística univariada" 
+format: html
+editor: visual
+---
+
+-   Análisis descriptivo de datos cualitativos y cuantitativos.\
+-   Funciones de resumen: `summary()`, `str()`.\
+-   Medidas de tendencia central y dispersión.\
+-   Gráficos de barras, histogramas y cajas.
