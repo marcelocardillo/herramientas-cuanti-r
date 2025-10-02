@@ -20,3 +20,5 @@ Este curso introduce el uso de **R** en las ciencias sociales, abordando desde c
 6.  [Unidad 6: Estadística inferencial](unidad6.qmd)\
 7.  [Unidad 7: Test de hipótesis](unidad7.qmd)\
 8.  [Unidad 8: Error estadístico y potencia del test](unidad8.qmd)
+
+git remote set-url origin <https://github.com/marcelocardillo/herramientas-cuanti-r.git>

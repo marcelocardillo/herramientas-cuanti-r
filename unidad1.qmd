@@ -5,9 +5,125 @@ editor: visual
 ---
 
 -   Lenguaje abierto y replicación del estudio científico\
+
+    R es un lenguaje abierto, lo que significa que su uso es libre, gratuito y que cuenta con una comunidad de escala global que constantemente desarrolla, revisa y mejora las herramientas disponibles. Esta apertura no solo democratiza el acceso al análisis estadístico, sino que también asegura que los procedimientos puedan ser compartidos y discutidos de manera transparente. En el ámbito de la investigación científica, la posibilidad de replicar un estudio es fundamental: permite comprobar los resultados, identificar posibles errores y fortalecer la validez de las conclusiones. En arqueología y antropología, donde los datos suelen ser complejos y las interpretaciones debatidas, la claridad metodológica que brinda trabajar con códigos abiertos es clave para construir un conocimiento más sólido y confiable.
+
+    Por otro lado, el uso de códigos facilita la replicación de los resultados y brinda mas "transparencia" al proceso de análisis y a los resultados.
+
 -   Concepto de dato y variable en R\
+
+    En R, todo análisis parte del reconocimiento de dos elementos básicos: los **datos** y las **variables**. Los datos son la información concreta que recolectamos en nuestras investigaciones —por ejemplo, las medidas de largo, ancho o espesor de artefactos líticos, o la codificación numérica de una acción social o conducta observada (por ejemplo, desacuerdo=0, acuerdo=1)—. Las variables, en cambio, representan las características que describen esos datos y que pueden tomar distintos valores. Una variable puede ser **cuantitativa** (medidas numéricas como peso o longitud) o **cualitativa** (categorías como el grado de acuerdo, o un color). En R, la distinción entre tipos de variables es fundamental porque determina qué operaciones estadísticas o gráficas son posibles.
+
+    En R, podemos organizar nuestros datos de distinta manera, aunque la más común que ceremos es el de "tabla" (o `data.frame`), donde cada **fila** corresponde a un caso observado (por ejemplo, un artefacto, un individio) y cada **columna** a una **variable** que describe sus características. Se entiende por dato a los valores específicos que cada variable toma en cada caso y que son de interés en la investigación.
+
+    ```{r}
+    # Por ejemplo, utilizando la función data.frame creamos un conjunto de datos simples con medidas de artefactos para cuatro sitios (A1, A2,A3,A4)
+
+    Artefactos=data.frame(
+      ID = c("A1", "A2", "A3", "A4"),
+      Tipo = c("Raspador", "Punta", "Raspador", "Cuchillo"),
+      Largo = c(45.2, 38.7, 50.1, 60.3),
+      Ancho = c(25.3, 18.4, 28.9, 30.1)
+    )
+
+
+    ```
+
+    Esto genera en la memoria de R un objeto del tipo data.frame que podemos llamar cuando lo necesitemos:
+
+```{r}
+# Visualizamos los datos
+print(Artefactos)
+
+```
+
 -   Instalación del programa, paquetes, repositorios y bases de datos\
--   Directorio de trabajo\
--   Introducción a R Studio\
+
+    El primer paso para comenzar a trabajar con R es instalar el **programa base**, que es libre y de código abierto. Puede descargarse directamente desde el **Comprehensive R Archive Network (CRAN)** mediante el siguiente enlace:\
+
+    [Descargar R desde CRAN](https://cran.r-project.org/)
+
+    Una vez instalado R, resulta muy recomendable instalar también **RStudio Desktop**, una interfaz gráfica que facilita el trabajo con scripts, paquetes y proyectos:
+
+    ![](images/clipboard-3468484841.png)
+
+    ![](images/clipboard-936794375.png)
+
+    Existen versiones de R para los sistemas operativos más comúnmente utilizados, aunque existen diferencias en la interface y en la organización de las distintas ventanas en los distintos sistemas
+
+    \
+    [Descargar RStudio Desktop](https://posit.co/download/rstudio-desktop/)
+
+    #### Instalación de paquetes
+
+    R funciona de manera modular mediante **paquetes**, que son colecciones de funciones, datos y documentación desarrollados por la comunidad. Para la descarga de paquetes, existen numerosos repositorios digitales que pueden seleccionarse desde la consola principal o empleando la función install.packages() desde la consola de R:
+
+    install.packages("nombre_del_paquete")
+
+    ![](images/clipboard-2975420826.png)
+
+-   Directorio de trabajo
+
+    En R, el **directorio de trabajo** es la carpeta de la computadora donde el programa busca los archivos para leerlos y donde guarda los resultados que se exporten (tablas, gráficos, bases de datos, etc.). Es importante conocer su ubicación y configurarlo correctamente para evitar errores de lectura o escritura.
+
+    Para determinar el directorio de trabajo se puede utilizar:
+
+    getwd()
+
+    \[1\] "C:/Users/marce/Documents/Estadistica en R para Cs Soc"
+
+    Para establecer manualmente el directorio o cambiar a otro existente podemos utilizar:
+
+setwd("C:/Documentos/SerminarioR")
+
+{r eval=FALSE}
+
+-   Introducción a R Studio
+
+    [![](images/clipboard-2243733661.png){width="390"}](https://posit.co/download/rstudio-desktop/)
+
+    RStudio proporciona una GUI (Graphical User Interface) fácil de usar que facilita la escritura, depuración y ejecución de código R. La GUI está dividida en cuatro paneles: la consola, el editor, el inspector de objetos y la vista de archivos.
+
+    RStudio incluye toda la gama de herramientas que están presentes en R incluyendo además herramientas de manejo de los datos propios de esta interfaz. Permite leer y ejecutar código en R y en otros formatos de lenguaje, como Python Soporte para paquetes: También proporciona soporte para los paquetes, que son extensiones del lenguaje R
+
 -   Actualización de paquetes\
+    En R, los **paquetes** son bibliotecas que se actualizan de manera frecuente para corregir errores, mejorar funciones o incorporar nuevas herramientas. Mantenerlos actualizados es fundamental para asegurar la compatibilidad con la versión de R instalada y garantizar la reproducibilidad de los análisis. La forma más sencilla de actualizar todos los paquetes de una vez es con la función `update.packages()`, que revisa automáticamente los repositorios de CRAN y descarga las versiones más recientes:
+
+    ```{r eval=FALSE}
+
+    # Actualizar todos los paquetes instalados
+    update.packages(ask = FALSE)
+    ```
+
+    ```{r eval=FALSE}
+
+    install.packages("archdata")
+
+    ```
+
+    ```{r}
+    #una vez instalado el paquete, podemos llamarlo con library()
+    library(archdata)
+
+    # Cargar una base de datos de ejemplo
+    data(DartPoints)
+
+    ```
+
+    ```{r}
+    #ver el nombre de las columnas y las primeras seis filas, (por defecto) utilizando la función head() 
+
+    head(DartPoints)
+    ```
+
 -   Empleo de inteligencia artificial (*OpenAI*) en R: alcances y limitaciones
+
+    Recientemente se han desarrollado interfaces que permiten conectar R con modelos de inteligencia artificial (IA) o producir código ejecutable, como los provistos por distintas OpenAI. En este campo, estas herramientas ofrecen nuevas posibilidades para la investigación arqueológica y antropológica: ya que pueden escribir código como parte de su lenguaje nativo. Sin embargo, su uso debe pensarse con cautela. Entre sus alcances, la IA puede acelerar procesos rutinarios, que requieren largo aprendizaje y propensos al error, aunque no sustituyen la interface humana y el razonamiento crítico del investigador. Esto se debe a que puede reproducir sesgos presentes en los datos y generar código erróneo e interpretaciones sesgadas en dirección a preguntas o metodologías poco claras. Es por ello que es recomendable seguir pasos metodológicos claros a la hora de interactuar con estos sistemas.
+
+-   Recursos externos:
+
+    Instalación e introducción a R studio
+
+    [![](images/clipboard-2674926064.png)](https://youtu.be/LBWclLwbtZg "Apectos basicos R Studio")Introducción al empleo de IA en R junto con R
+
+    ![](images/clipboard-3211447231.jpeg){width="671"}

@@ -20,6 +20,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -169,19 +204,110 @@ ul.task-list li input[type="checkbox"] {
 
 
 <ul>
-<li>Lenguaje abierto y replicación del estudio científico<br>
-</li>
-<li>Concepto de dato y variable en R<br>
-</li>
-<li>Instalación del programa, paquetes, repositorios y bases de datos<br>
-</li>
-<li>Directorio de trabajo<br>
-</li>
-<li>Introducción a R Studio<br>
-</li>
-<li>Actualización de paquetes<br>
-</li>
-<li>Empleo de inteligencia artificial (<em>OpenAI</em>) en R: alcances y limitaciones</li>
+<li><p>Lenguaje abierto y replicación del estudio científico<br>
+</p>
+<p>R es un lenguaje abierto, lo que significa que su uso es libre, gratuito y que cuenta con una comunidad de escala global que constantemente desarrolla, revisa y mejora las herramientas disponibles. Esta apertura no solo democratiza el acceso al análisis estadístico, sino que también asegura que los procedimientos puedan ser compartidos y discutidos de manera transparente. En el ámbito de la investigación científica, la posibilidad de replicar un estudio es fundamental: permite comprobar los resultados, identificar posibles errores y fortalecer la validez de las conclusiones. En arqueología y antropología, donde los datos suelen ser complejos y las interpretaciones debatidas, la claridad metodológica que brinda trabajar con códigos abiertos es clave para construir un conocimiento más sólido y confiable.</p>
+<p>Por otro lado, el uso de códigos facilita la replicación de los resultados y brinda mas “transparencia” al proceso de análisis y a los resultados.</p></li>
+<li><p>Concepto de dato y variable en R<br>
+</p>
+<p>En R, todo análisis parte del reconocimiento de dos elementos básicos: los <strong>datos</strong> y las <strong>variables</strong>. Los datos son la información concreta que recolectamos en nuestras investigaciones —por ejemplo, las medidas de largo, ancho o espesor de artefactos líticos, o la codificación numérica de una acción social o conducta observada (por ejemplo, desacuerdo=0, acuerdo=1)—. Las variables, en cambio, representan las características que describen esos datos y que pueden tomar distintos valores. Una variable puede ser <strong>cuantitativa</strong> (medidas numéricas como peso o longitud) o <strong>cualitativa</strong> (categorías como el grado de acuerdo, o un color). En R, la distinción entre tipos de variables es fundamental porque determina qué operaciones estadísticas o gráficas son posibles.</p>
+<p>En R, podemos organizar nuestros datos de distinta manera, aunque la más común que ceremos es el de “tabla” (o <code>data.frame</code>), donde cada <strong>fila</strong> corresponde a un caso observado (por ejemplo, un artefacto, un individio) y cada <strong>columna</strong> a una <strong>variable</strong> que describe sus características. Se entiende por dato a los valores específicos que cada variable toma en cada caso y que son de interés en la investigación.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Por ejemplo, utilizando la función data.frame creamos un conjunto de datos simples con medidas de artefactos para cuatro sitios (A1, A2,A3,A4)</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>Artefactos<span class="ot">=</span><span class="fu">data.frame</span>(</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">ID =</span> <span class="fu">c</span>(<span class="st">"A1"</span>, <span class="st">"A2"</span>, <span class="st">"A3"</span>, <span class="st">"A4"</span>),</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">Tipo =</span> <span class="fu">c</span>(<span class="st">"Raspador"</span>, <span class="st">"Punta"</span>, <span class="st">"Raspador"</span>, <span class="st">"Cuchillo"</span>),</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">Largo =</span> <span class="fu">c</span>(<span class="fl">45.2</span>, <span class="fl">38.7</span>, <span class="fl">50.1</span>, <span class="fl">60.3</span>),</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">Ancho =</span> <span class="fu">c</span>(<span class="fl">25.3</span>, <span class="fl">18.4</span>, <span class="fl">28.9</span>, <span class="fl">30.1</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Esto genera en la memoria de R un objeto del tipo data.frame que podemos llamar cuando lo necesitemos:</p></li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualizamos los datos</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(Artefactos)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  ID     Tipo Largo Ancho
+1 A1 Raspador  45.2  25.3
+2 A2    Punta  38.7  18.4
+3 A3 Raspador  50.1  28.9
+4 A4 Cuchillo  60.3  30.1</code></pre>
+</div>
+</div>
+<ul>
+<li><p>Instalación del programa, paquetes, repositorios y bases de datos<br>
+</p>
+<p>El primer paso para comenzar a trabajar con R es instalar el <strong>programa base</strong>, que es libre y de código abierto. Puede descargarse directamente desde el <strong>Comprehensive R Archive Network (CRAN)</strong> mediante el siguiente enlace:<br>
+</p>
+<p><a href="https://cran.r-project.org/">Descargar R desde CRAN</a></p>
+<p>Una vez instalado R, resulta muy recomendable instalar también <strong>RStudio Desktop</strong>, una interfaz gráfica que facilita el trabajo con scripts, paquetes y proyectos:</p>
+<p><img src="images/clipboard-3468484841.png" class="img-fluid"></p>
+<p><img src="images/clipboard-936794375.png" class="img-fluid"></p>
+<p>Existen versiones de R para los sistemas operativos más comúnmente utilizados, aunque existen diferencias en la interface y en la organización de las distintas ventanas en los distintos sistemas</p>
+<p><br>
+<a href="https://posit.co/download/rstudio-desktop/">Descargar RStudio Desktop</a></p>
+<h4 id="instalación-de-paquetes" class="anchored">Instalación de paquetes</h4>
+<p>R funciona de manera modular mediante <strong>paquetes</strong>, que son colecciones de funciones, datos y documentación desarrollados por la comunidad. Para la descarga de paquetes, existen numerosos repositorios digitales que pueden seleccionarse desde la consola principal o empleando la función install.packages() desde la consola de R:</p>
+<p>install.packages(“nombre_del_paquete”)</p>
+<p><img src="images/clipboard-2975420826.png" class="img-fluid"></p></li>
+<li><p>Directorio de trabajo</p>
+<p>En R, el <strong>directorio de trabajo</strong> es la carpeta de la computadora donde el programa busca los archivos para leerlos y donde guarda los resultados que se exporten (tablas, gráficos, bases de datos, etc.). Es importante conocer su ubicación y configurarlo correctamente para evitar errores de lectura o escritura.</p>
+<p>Para determinar el directorio de trabajo se puede utilizar:</p>
+<p>getwd()</p>
+<p>[1] “C:/Users/marce/Documents/Estadistica en R para Cs Soc”</p>
+<p>Para establecer manualmente el directorio o cambiar a otro existente podemos utilizar:</p></li>
+</ul>
+<p>setwd(“C:/Documentos/SerminarioR”)</p>
+<p>{r eval=FALSE}</p>
+<ul>
+<li><p>Introducción a R Studio</p>
+<p><a href="https://posit.co/download/rstudio-desktop/"><img src="images/clipboard-2243733661.png" class="img-fluid" width="390"></a></p>
+<p>RStudio proporciona una GUI (Graphical User Interface) fácil de usar que facilita la escritura, depuración y ejecución de código R. La GUI está dividida en cuatro paneles: la consola, el editor, el inspector de objetos y la vista de archivos.</p>
+<p>RStudio incluye toda la gama de herramientas que están presentes en R incluyendo además herramientas de manejo de los datos propios de esta interfaz. Permite leer y ejecutar código en R y en otros formatos de lenguaje, como Python Soporte para paquetes:&nbsp;También proporciona soporte para los paquetes, que son extensiones del lenguaje R</p></li>
+<li><p>Actualización de paquetes<br>
+En R, los <strong>paquetes</strong> son bibliotecas que se actualizan de manera frecuente para corregir errores, mejorar funciones o incorporar nuevas herramientas. Mantenerlos actualizados es fundamental para asegurar la compatibilidad con la versión de R instalada y garantizar la reproducibilidad de los análisis. La forma más sencilla de actualizar todos los paquetes de una vez es con la función <code>update.packages()</code>, que revisa automáticamente los repositorios de CRAN y descarga las versiones más recientes:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Actualizar todos los paquetes instalados</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">update.packages</span>(<span class="at">ask =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"archdata"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co">#una vez instalado el paquete, podemos llamarlo con library()</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(archdata)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Cargar una base de datos de ejemplo</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(DartPoints)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co">#ver el nombre de las columnas y las primeras seis filas, (por defecto) utilizando la función head() </span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(DartPoints)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Name Catalog     TARL  Quad Length Width Thickness B.Width J.Width H.Length
+1 Darl 41-0322 41CV0536 26/59   42.8  15.8       5.8    11.3    10.6     11.6
+2 Darl 35-2946 41CV0235 21/63   40.5  17.4       5.8      NA    13.7     12.9
+3 Darl 35-2921 41CV0132 20/63   37.5  16.3       6.1    12.1    11.3      8.2
+4 Darl 36-3487 41CV0594 10/54   40.3  16.1       6.3    13.5    11.7      8.3
+5 Darl 36-3321 41CV1023 12/58   30.6  17.1       4.0    12.6    11.2      8.9
+6 Darl 35-2959 41CV0235 21/63   41.8  16.8       4.1    12.7    11.5     11.0
+  Weight Blade.Sh Base.Sh Should.Sh Should.Or Haft.Sh Haft.Or
+1    3.6        S       I         S         T       S       E
+2    4.5        S       I         S         T       S       E
+3    3.6        S       I         S         T       S       E
+4    4.0        S       I         S         T       S       E
+5    2.3        S       I         S         T       S       E
+6    3.0        S       E         I         T       I       C</code></pre>
+</div>
+</div></li>
+<li><p>Empleo de inteligencia artificial (<em>OpenAI</em>) en R: alcances y limitaciones</p>
+<p>Recientemente se han desarrollado interfaces que permiten conectar R con modelos de inteligencia artificial (IA) o producir código ejecutable, como los provistos por distintas OpenAI. En este campo, estas herramientas ofrecen nuevas posibilidades para la investigación arqueológica y antropológica: ya que pueden escribir código como parte de su lenguaje nativo. Sin embargo, su uso debe pensarse con cautela. Entre sus alcances, la IA puede acelerar procesos rutinarios, que requieren largo aprendizaje y propensos al error, aunque no sustituyen la interface humana y el razonamiento crítico del investigador. Esto se debe a que puede reproducir sesgos presentes en los datos y generar código erróneo e interpretaciones sesgadas en dirección a preguntas o metodologías poco claras. Es por ello que es recomendable seguir pasos metodológicos claros a la hora de interactuar con estos sistemas.</p></li>
+<li><p>Recursos externos:</p>
+<p>Instalación e introducción a R studio</p>
+<p><a href="https://youtu.be/LBWclLwbtZg" title="Apectos basicos R Studio"><img src="images/clipboard-2674926064.png" class="img-fluid"></a>Introducción al empleo de IA en R junto con R</p>
+<p><img src="images/clipboard-3211447231.jpeg" class="img-fluid" width="671"></p></li>
 </ul>
 
 
